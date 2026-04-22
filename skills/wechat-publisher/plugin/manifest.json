@@ -1,0 +1,25 @@
+{
+  "name": "wechat-publisher",
+  "version": "1.0.0",
+  "description": "微信公众号文章发布 Agent Skill - 智能分析文章内容并发布到微信公众号",
+  "author": "Your Name",
+  "type": "skill",
+  "capabilities": [
+    "文章智能分析和优化",
+    "自动生成文章摘要",
+    "封面图片推荐",
+    "内容格式化和美化",
+    "发布到微信公众号"
+  ],
+  "commands": [
+    {
+      "name": "wechat:publish",
+      "description": "智能发布文章到微信公众号（支持内容分析、摘要生成、格式优化）",
+      "handler": "skill.sh"
+    }
+  ],
+  "dependencies": {
+    "python": ">=3.7",
+    "packages": ["requests>=2.28.0"]
+  }
+}

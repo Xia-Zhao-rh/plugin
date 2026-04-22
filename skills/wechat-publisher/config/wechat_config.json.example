@@ -1,0 +1,5 @@
+{
+  "appid": "your_wechat_appid_here",
+  "secret": "your_wechat_secret_here",
+  "comment": "请将此文件重命名为 wechat_config.json 并填入你的微信公众号 AppID 和 AppSecret"
+}
